@@ -1,0 +1,7 @@
+{
+  "run_name": "herbert-base",
+  "model_dir": "/Users/julia/PycharmProjects/malemiasta/problem-classification-model/models/herbert-base",
+  "threshold": 0.5,
+  "subset_acc": 0.9812889812889813,
+  "num_samples": 481
+}

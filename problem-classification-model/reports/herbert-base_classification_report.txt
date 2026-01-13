@@ -1,0 +1,16 @@
+                      precision    recall  f1-score   support
+
+       label_parking       1.00      1.00      1.00        51
+        label_smieci       1.00      1.00      1.00        56
+         label_halas       1.00      0.96      0.98        49
+label_infrastruktura       0.98      0.97      0.98        64
+label_bezpieczenstwo       0.98      1.00      0.99        52
+     label_zwierzeta       0.98      1.00      0.99        51
+     label_transport       1.00      0.96      0.98        52
+        label_zielen       1.00      1.00      1.00        52
+          label_inne       1.00      0.95      0.97        57
+
+           micro avg       0.99      0.98      0.99       484
+           macro avg       0.99      0.98      0.99       484
+        weighted avg       0.99      0.98      0.99       484
+         samples avg       0.99      0.98      0.99       484

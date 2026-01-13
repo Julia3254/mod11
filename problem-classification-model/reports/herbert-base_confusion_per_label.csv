@@ -1,0 +1,10 @@
+label,tn,fp,fn,tp
+label_parking,430,0,0,51
+label_smieci,425,0,0,56
+label_halas,432,0,2,47
+label_infrastruktura,416,1,2,62
+label_bezpieczenstwo,428,1,0,52
+label_zwierzeta,429,1,0,51
+label_transport,429,0,2,50
+label_zielen,429,0,0,52
+label_inne,424,0,3,54

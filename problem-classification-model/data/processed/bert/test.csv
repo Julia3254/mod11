@@ -1,0 +1,482 @@
+text,label_parking,label_smieci,label_halas,label_infrastruktura,label_bezpieczenstwo,label_zwierzeta,label_transport,label_zielen,label_inne
+Proszę o interwencję: Uszkodzenia. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Uszkodzenia. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Dewastacja lub uszkodzenie przystanku. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,1,0,0
+Odpady Przepełnione pojemniki na odpady komunalne,0,1,0,0,0,0,0,0,0
+Odpady Spalanie odpadów,0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę: Wodno-kanalizacyjne Awaria wodociągu, hydrantu. Proszę o rozpatrzenie i informację zwrotną.",0,0,0,0,0,0,0,0,1
+Zwierzęta Martwe,0,0,0,0,0,1,0,0,0
+Zieleń miejska Place zabaw,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: miejska Place zabaw. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla miejska Zaproponuj nową ławkę. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję: Oświetlenie uliczne i sygnalizacja świetlna Uszkodzona sygnalizacja świetlna. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Odpady Przepełnione kosze uliczne,0,1,0,0,0,0,0,0,0
+Od kilku dni Przepełnione kosze uliczne. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+W okolicy Porządek i bezpieczeństwo Mowa nienawiści. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Znaki drogowe i nielegalne reklamy Odnowienie oznakowania poziomego,0,0,0,1,0,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Porządek i bezpieczeństwo Fetor/Odór. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Wodno-kanalizacyjne Studzienka - jezdnia,0,0,0,1,0,0,0,0,0
+Inne interwencje Inne interwencje,0,0,0,0,0,0,0,0,1
+Pojazdy i parkowanie Wrak/auto bez tablic rej.,1,0,0,0,0,0,0,0,0
+Proszę o interwencję w sprawie: Porządek i bezpieczeństwo Zakłócanie porządku w miejscu publicznym. Sytuacja wymaga pilnej uwagi.,0,0,0,0,1,0,0,0,0
+Zgłaszam problem ze zwierzętami: Zwierzęta Ptaki ranne. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Znaki drogowe i nielegalne reklamy Sugestie zmian oznakowania,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Znaki drogowe i nielegalne reklamy Sugestie zmian oznakowania. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Odpady Brak worków,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Brak worków. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Porządek i bezpieczeństwo Awaria windy/platformy. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Zgłaszam problem infrastruktury: Oświetlenie uliczne i sygnalizacja świetlna Inna awaria elektryczna. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję w sprawie: miejska Parki. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Odpady Bałagan po odbiorze,0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Bałagan po odbiorze. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+Proszę o interwencję: Znaki drogowe i nielegalne reklamy Uszkodzenia tablic informacyjnych. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Ścieżki i infrastruktura rowerowa. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Odśnieżanie. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Zgubiono/znaleziono Zgubiono,0,0,0,0,0,0,0,0,1
+Pojazdy i parkowanie Uszkodzenia parkomatów,1,0,0,1,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Uszkodzenia parkomatów. Problem powtarza się codziennie.,1,0,0,1,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Brak pojemników na odpady komunalne. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Odpady Zaśmiecenie PGO,0,1,0,0,0,0,0,0,0
+Jarmark Św. Dominika Jarmark Św. Dominika,0,0,0,0,0,0,0,0,1
+"Na naszym osiedlu występuje problem: Uwagi dotyczące Czystego Miasta. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Proszę o interwencję: Zaproponuj stojak rowerowy. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Samochód zaparkowany na chodniku blokuje przejście dla pieszych przy ul. Głównej 15,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Od tygodnia stoi auto na miejscu dla niepełnosprawnych bez odpowiedniej nalepki. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+"Proszę o rozwiązanie sytuacji: Kierowca zostawił samochód na trawniku przed blokiem, niszczy zieleń. Problem powtarza się codziennie.",1,0,0,0,0,0,0,0,0
+"Proszę o rozwiązanie sytuacji: Auto stoi na przejściu dla pieszych od wczoraj, utrudnia widoczność. Problem powtarza się codziennie.",1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Ktoś regularnie parkuje na zakazie przy szkole podstawowej. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Na osiedlu Słonecznym ciągle parkują na ścieżce rowerowej,1,0,0,0,0,0,0,0,0
+Proszę o interwencję - auto bez tablic rejestracyjnych stoi od miesiąca,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Proszę o interwencję - auto bez tablic rejestracyjnych stoi od miesiąca. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Nielegalne parkowanie na drodze pożarowej przy bloku nr 7. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Porzucony wrak samochodu przy ul. Leśnej 22 od dwóch tygodni. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Samochody parkują na nowo położonej nawierzchni mimo zakazu. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Proszę o kontrolę parkowania na ul. Mickiewicza - totalna samowolka. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Worki ze śmieciami leżą na chodniku od kilku dni. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Firma budowlana zostawiła odpady na chodniku i odjechała. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+"Kontener na odzież jest przepełniony, ubrania leżą dookoła",0,1,0,0,0,0,0,0,0
+Ktoś regularnie wyrzuca śmieci do rowu przy drodze gminnej,0,1,0,0,0,0,0,0,0
+"Brak wywozu śmieci od dwóch tygodni, kosze przepełnione",0,1,0,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Budowa obok nie przestrzega godzin ciszy nocnej. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: Młodzież hałasuje na placu zabaw do późna w nocy. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Imprezy w lokalu przy ul. Wesołej zakłócają spokój mieszkańców,0,0,1,0,0,0,0,0,0
+Sąsiad używa głośnych elektronarzędzi w niedzielę,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Alarmy samochodowe włączają się w nocy bez powodu na parkingu. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Dyskoteka w piwnicy bloku - muzyka dudni przez ściany,0,0,1,0,0,0,0,0,0
+Od kilku dni Prace drogowe prowadzone są w godzinach nocnych. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Od kilku dni Wentylacja restauracji hałasuje przez całą noc. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Impreza plenerowa przy ul. Parkowej przekracza dopuszczalny poziom hałasu,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: Impreza plenerowa przy ul. Parkowej przekracza dopuszczalny poziom hałasu. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Od kilku dni Agregat prądotwórczy u sąsiada pracuje całą dobę. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: Agregat prądotwórczy u sąsiada pracuje całą dobę. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+"Od kilku dni Koncerty w amfiteatrze są zbyt głośne, słychać je w całej dzielnicy. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.",0,0,1,0,0,0,0,0,0
+"Psy w schronisku szczekają non-stop, mieszkamy obok",0,0,1,0,0,0,0,0,0
+"Na terenie osiedla Chodnik przy szkole jest zniszczony, płyty odstają. Proszę o naprawę w możliwie krótkim czasie.",0,0,0,1,0,0,0,0,0
+Sygnalizacja świetlna na skrzyżowaniu mruga na żółto już tydzień,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Sygnalizacja świetlna na skrzyżowaniu mruga na żółto już tydzień. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Asfalt na ścieżce rowerowej jest popękany i niebezpieczny. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+"Na terenie osiedla Brak oświetlenia na nowym osiedlu, ciemno i niebezpiecznie. Proszę o naprawę w możliwie krótkim czasie.",0,0,0,1,0,0,0,0,0
+"Proszę o interwencję: Droga gruntowa jest nieprzejezdna po deszczu, same kałuże i błoto. Po deszczu sytuacja się pogarsza.",0,0,0,1,0,0,0,0,0
+Fontanna w parku nie działa od początku sezonu,0,0,0,1,0,0,0,0,0
+"Progi zwalniające są za wysokie, samochody szorują podwoziem",0,0,0,1,0,0,0,0,0
+"Proszę o interwencję: Progi zwalniające są za wysokie, samochody szorują podwoziem. Po deszczu sytuacja się pogarsza.",0,0,0,1,0,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Podejrzany mężczyzna kręci się przy szkole podstawowej. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Graffiti z wulgarnymi napisami na murze kościoła,0,0,0,0,1,0,0,0,0
+Wandale zniszczyli wiatę przystankową w nocy,0,0,0,0,1,0,0,0,0
+W okolicy Sprzedaż alkoholu nieletnim w sklepie przy ul. Młyńskiej. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+W okolicy Grupa osób pije alkohol na placu zabaw. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+"Wybita szyba w budynku przy drodze, odłamki na chodniku",0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Bójka przed klubem nocnym każdy weekend. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Ktoś podpalił kosz na śmieci w parku. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Proszę o interwencję w sprawie: Bezdomni nocują w bramie naszego bloku. Sytuacja wymaga pilnej uwagi.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Dzieci rzucają kamieniami w przejeżdżające samochody. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Żebracy agresywnie nagabują przechodniów przy centrum handlowym,0,0,0,0,1,0,0,0,0
+Spożywanie narkotyków w przejściu podziemnym,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Spożywanie narkotyków w przejściu podziemnym. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Proszę o interwencję w sprawie: Podejrzana paczka pozostawiona przy ławce w centrum. Sytuacja wymaga pilnej uwagi.,0,0,0,0,1,0,0,0,0
+"Na osiedlu Bezpański pies biega po osiedlu, wygląda na chorego. Sytuacja jest uciążliwa dla mieszkańców.",0,0,0,0,0,1,0,0,0
+"Proszę o interwencję: Bezpański pies biega po osiedlu, wygląda na chorego. Problem pojawia się regularnie.",0,0,0,0,0,1,0,0,0
+"Na osiedlu Sąsiad trzyma dużo kotów w mieszkaniu, smród na klatce. Sytuacja jest uciążliwa dla mieszkańców.",0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Dzik wchodzi na teren posesji i niszczy ogród. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Bezpańskie koty rozmnażają się w piwnicy bloku,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Pies bez smyczy i kagańca biega po placu zabaw. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Znaleziono porzuconego psa przywiązanego do drzewa,0,0,0,0,0,1,0,0,0
+Od jakiegoś czasu Kierowca tramwaju zachowywał się nieuprzejmie wobec pasażerów. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+"Od jakiegoś czasu Przystanek autobusowy jest źle oznaczony, brak rozkładu. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.",0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Klimatyzacja w autobusie nie działa w upały. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Autobus odjechał przed czasem z rozkładu. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Proszę o weryfikację: Bilet kupiony w aplikacji nie został uznany przez kontrolera. Rozkład jazdy nie zgadza się z rzeczywistością.,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Bilet kupiony w aplikacji nie został uznany przez kontrolera. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Rampa dla wózków w tramwaju nie działała. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Brak ławki na przystanku dla osób starszych,0,0,0,0,0,0,1,0,0
+Wyświetlacz na przystanku pokazuje błędne informacje,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Wyświetlacz na przystanku pokazuje błędne informacje. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+"Proszę o weryfikację: Drzwi w autobusie zamknęły się zbyt szybko, prawie przytrzasnęły dziecko. Rozkład jazdy nie zgadza się z rzeczywistością.",0,0,0,0,0,0,1,0,0
+Zgłaszam sprawę związaną z zielenią: Suche gałęzie zwisają nad ścieżką w parku. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+"Zgłaszam sprawę związaną z zielenią: Martwe drzewo przy placu zabaw, zagrożenie dla dzieci. Proszę o uporządkowanie/konserwację.",0,0,0,0,0,0,0,1,0
+Ktoś wyciął drzewo na terenie publicznym bez pozwolenia,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Ktoś wyciął drzewo na terenie publicznym bez pozwolenia. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Uschnięte kwiaty w donicach miejskich od tygodni. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Bluszcz zarasta przystanek autobusowy,0,0,0,0,0,0,0,1,0
+"Zgłaszam sprawę związaną z zielenią: Trawa na rondzie jest spalona, wygląda nieestetycznie. Proszę o uporządkowanie/konserwację.",0,0,0,0,0,0,0,1,0
+Krzewy przy parkingu blokują miejsce parkingowe,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: Plac zabaw zarasta chwastami. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: Drzewa przy ul. Lipowej wymagają przycięcia. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Kiedy będzie czynny urząd w święto?,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Zgłaszam błąd w ewidencji gruntów dotyczący mojej działki. Dziękuję.,0,0,0,0,0,0,0,0,1
+Nie otrzymałem odpowiedzi na pismo złożone miesiąc temu,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Błąd w naliczeniu podatku od nieruchomości. Dziękuję.,0,0,0,0,0,0,0,0,1
+Czy mogę zarezerwować salę w domu kultury na urodziny?,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Jak uzyskać zaświadczenie o niezaleganiu z podatkami?. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Proszę o informację o planach zagospodarowania przestrzennego. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Proszę o informację o planach zagospodarowania przestrzennego. Dziękuję.,0,0,0,0,0,0,0,0,1
+Na ulicy/parkingu Auto zaparkowane na wysepce przy rondzie stwarza zagrożenie. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Samochód blokuje bramę wjazdową do posesji. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Parkowanie na łuku drogi ogranicza widoczność kierowcom. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Auto blokuje dostęp do skrzynki elektrycznej,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Auto blokuje dostęp do skrzynki elektrycznej. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Samochód stoi na ścieżce dla pieszych w parku,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Parkowanie przy wjeździe na osiedle powoduje zatory. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Auto z włączonymi światłami awaryjnymi blokuje ulicę od rana. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Samochód stoi na zakazie zatrzymywania przy aptece. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Auto zatarasowało wyjście ewakuacyjne ze szkoły,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Auto zatarasowało wyjście ewakuacyjne ze szkoły. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Auto dostawcze blokuje przejazd przez osiedle codziennie,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Auto dostawcze blokuje przejazd przez osiedle codziennie. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Parkowanie na zakręcie stwarza zagrożenie dla ruchu. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Samochód zaparkowany tyłem do jazdy na jednokierunkowej,1,0,0,0,0,0,0,0,0
+Ktoś zaparkował na terenie placu budowy mimo ogrodzenia,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Auto z reklamą stoi na parkingu od miesiąca bez ruchu. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Ktoś parkuje regularnie na wyjeździe z garażu. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Parkowanie na zieleńcu przed urzędem niszczy trawę. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Samochód dostawczy blokuje ścieżkę rowerową codziennie rano,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Samochód dostawczy blokuje ścieżkę rowerową codziennie rano. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Samochód dostawczy blokuje ścieżkę rowerową codziennie rano. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Auto z przyczepą zatarasowało całą zatokę parkingową,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Auto z przyczepą zatarasowało całą zatokę parkingową. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Kierowca zaparkował na środku ronda i odszedł,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Parkowanie przy bramie cmentarza blokuje kondukty. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Samochód stoi na zakazie przy stacji benzynowej. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Samochód stoi na zakazie przy stacji benzynowej. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Kierowcy parkują na nowym bulwarze mimo zakazu. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Ktoś zostawił kampera na parkingu osiedlowym na miesiąc. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Parkowanie przy źle oznakowanym skrzyżowaniu powoduje wypadki,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Parkowanie przy studni kanalizacyjnej utrudnia konserwację. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Na ulicy/parkingu Samochód blokuje dostęp do bankomatu od rana. Jest to niebezpieczne i utrudnia ruch. Proszę o działania.,1,0,0,0,0,0,0,0,0
+Zgłaszam problem z parkowaniem: Auto pozostawione w strefie płatnego parkowania bez biletu. Samochody blokują przejście/przejazd. Proszę o kontrolę.,1,0,0,0,0,0,0,0,0
+Proszę o rozwiązanie sytuacji: Ktoś regularnie parkuje przy wyjściu ze żłobka. Problem powtarza się codziennie.,1,0,0,0,0,0,0,0,0
+Pojemnik na plastik jest dziurawy i wszystko wylatuje przy wietrze,0,1,0,0,0,0,0,0,0
+Od kilku dni Brak wywozu śmieci od dwóch tygodni i kosze przepełnione. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Ktoś wysypał gruz budowlany na drogę leśną. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Pojemniki na segregację są źle opisane i nikt nie wie co gdzie wrzucać,0,1,0,0,0,0,0,0,0
+Śmieci zalegają w rowie melioracyjnym i blokują odpływ wody,0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Stara lodówka porzucona przy przystanku autobusowym. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+Od kilku dni po remoncie zalegają na klatce schodowej od tygodnia. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: po remoncie zalegają na klatce schodowej od tygodnia. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Od kilku dni Pojemnik na papier jest zniszczony i nie zamyka się. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+Od kilku dni Ktoś wylał olej silnikowy na trawnik przy garażach. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: budowlane zalegają na chodniku przy remoncie. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: budowlane zalegają na chodniku przy remoncie. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Przepełnione kosze na psie odchody w parku. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Przepełnione kosze na psie odchody w parku. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Ktoś spalił odpady w nocy i został popiół na trawniku. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Stare gazety i kartony rozrzucone przy altance śmietnikowej,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Stare gazety i kartony rozrzucone przy altance śmietnikowej. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Stare gazety i kartony rozrzucone przy altance śmietnikowej. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+Odpady chemiczne wyrzucone do pojemnika na plastik,0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Ktoś wyrzuca śmieci przez okno wprost na podwórko. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+Od kilku dni elektroniczne porzucone przy przystanku tramwajowym. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: elektroniczne porzucone przy przystanku tramwajowym. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Stara pralka stoi przy śmietniku od miesiąca,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Stare dywany i wykładziny porzucone przy garażach. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Śmieci zalegają przy wejściu do lasu od tygodni,0,1,0,0,0,0,0,0,0
+Od kilku dni Pojemnik na szkło jest pęknięty i niebezpieczny. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+Ktoś wyrzucił całą zawartość mieszkania na trawnik,0,1,0,0,0,0,0,0,0
+Pojemniki na odpady stoją zbyt daleko od bloku,0,1,0,0,0,0,0,0,0
+Od kilku dni Stare materace blokują dostęp do altanki śmietnikowej. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Ktoś wyrzuca puste opakowania po lekach do parku. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Zużyte filtry olejowe porzucone przy drodze,0,1,0,0,0,0,0,0,0
+Od kilku dni Stare krzesła i stoły zalegają przy śmietniku. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Śmieci zbierają się przy ogrodzeniu szkoły. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Od kilku dni Klimatyzator w sklepie obok hałasuje całą dobę i nie można spać. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Od kilku dni Koncerty w amfiteatrze są zbyt głośne i słychać je w całej dzielnicy. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Psy w schronisku szczekają non-stop a mieszkamy obok. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Hałas z klubu fitness przenika przez ściany mieszkania,0,0,1,0,0,0,0,0,0
+Od kilku dni z klubu fitness przenika przez ściany mieszkania. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: Głośna muzyka z samochodu zaparkowanego pod oknem. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: z wentylacji supermarketu zakłóca sen. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Głośne rozmowy na balkonie sąsiada w nocy. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Od kilku dni Szczekanie psa sąsiada przez całą noc. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Ciągły szum z transformatora przy bloku,0,0,1,0,0,0,0,0,0
+Głośna reklama dźwiękowa przy sklepie cały dzień,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Prace przy torach kolejowych w nocy. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Głośne próby zespołu muzycznego w garażu,0,0,1,0,0,0,0,0,0
+Hałas z lodówki sklepowej wystawionej na zewnątrz,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: z lodówki sklepowej wystawionej na zewnątrz. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: Głośne nawożenie ogródków działkowych maszynami. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Hałas z odkurzacza przemysłowego przy sklepie,0,0,1,0,0,0,0,0,0
+Od kilku dni Wiercenie i kucie u sąsiada w weekendy. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: Głośne wesela w ogrodzie co weekend latem. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: Głośny silnik statku na rzece zakłóca spokój. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Od kilku dni z placu manewrowego szkoły jazdy. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Od kilku dni Syreny alarmowe testowane zbyt często. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Głośne wyładunki towaru nocą przy hurtowni. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: z generatora na placu budowy nocą. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Ciągły szum z chłodni przy restauracji,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: z odśnieżarki o 4 rano. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Od kilku dni Głośne testowanie silników w warsztacie. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Dziura w jezdni na ul. Polnej i można uszkodzić zawieszenie,0,0,0,1,0,0,0,0,0
+Pęknięta rura wodociągowa przy ul. Szkolnej i woda leje się na ulicę,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Krawężnik przy przejściu nie jest obniżony i stanowi problem dla wózków. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Uszkodzona nawierzchnia przy wjeździe do garażu podziemnego. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Lampa uliczna świeci się w dzień i nie wyłącza się. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Uszkodzony próg zwalniający wystaje ponad nawierzchnię. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Dziura w moście dla pieszych i widać konstrukcję. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Barierki przy rzece są zardzewiałe i niestabilne. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Przystanek bez dachu po ostatniej wichurze. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Słup ogłoszeniowy jest przechylony i może spaść. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Oświetlenie boiska sportowego nie działa od tygodnia,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Rynna przy budynku gminnym jest oderwana. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Pęknięty asfalt tworzy kałuże przy przejściu dla pieszych,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Uszkodzona wiata śmietnikowa po wichurze. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Schody na kładkę są uszkodzone i brakuje kilku stopni,0,0,0,1,0,0,0,0,0
+Brak barierki przy schodach do przejścia podziemnego,0,0,0,1,0,0,0,0,0
+Uszkodzone ogrodzenie placu zabaw dla dzieci,0,0,0,1,0,0,0,0,0
+Brak oświetlenia tunelu pod torami kolejowymi,0,0,0,1,0,0,0,0,0
+Uszkodzona rampa dla niepełnosprawnych przy bibliotece,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Uszkodzona poręcz na moście dla pieszych. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Pęknięcie nawierzchni przy studzience telekomunikacyjnej. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Zapadnięta kostka brukowa na placu miejskim,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Awaria przepompowni powoduje zalewanie ulicy. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Uszkodzona nawierzchnia przy wejściu na stadion,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Awaria oświetlenia na całej ulicy od burzy. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Awaria oświetlenia na całej ulicy od burzy. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Uszkodzone schody prowadzące do parku,0,0,0,1,0,0,0,0,0
+Zarwana nawierzchnia przy wjeździe do szkoły,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Zarwana nawierzchnia przy wjeździe do szkoły. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Zarwana nawierzchnia przy wjeździe do szkoły. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Uszkodzona nawierzchnia na ścieżce zdrowia. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Uszkodzona studzienka przy przystanku autobusowym. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+W okolicy Podpalenie altanki śmietnikowej przy bloku. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Kradzież elementów ogrodzenia placu zabaw,0,0,0,0,1,0,0,0,0
+Proszę o interwencję w sprawie: Pobicie przechodnia przy ul. Ciemnej. Sytuacja wymaga pilnej uwagi.,0,0,0,0,1,0,0,0,0
+Wandale wyrywają rośliny z klombów miejskich,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Handel podróbkami na targowisku. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+W okolicy Groźby wobec mieszkańców ze strony grupy młodzieży. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Proszę o interwencję w sprawie: Zastraszanie seniorów przez oszustów na osiedlu. Sytuacja wymaga pilnej uwagi.,0,0,0,0,1,0,0,0,0
+Proszę o interwencję w sprawie: Dewastacja tablic informacyjnych w parku. Sytuacja wymaga pilnej uwagi.,0,0,0,0,1,0,0,0,0
+W okolicy Podejrzany samochód parkuje przy szkole codziennie. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Zaczepianie kobiet przez grupę mężczyzn przy dworcu,0,0,0,0,1,0,0,0,0
+W okolicy Niszczenie nasadzeń przez młodzież na rowerach. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Bójki kibiców przy stadionie w dniu meczów,0,0,0,0,1,0,0,0,0
+Niszczenie rowerów miejskich przez wandali,0,0,0,0,1,0,0,0,0
+W okolicy Podejrzane zachowanie osoby przy bankomacie. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Proszę o interwencję w sprawie: Podejrzane zachowanie osoby przy bankomacie. Sytuacja wymaga pilnej uwagi.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Wandalizm w toaletach publicznych. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+W okolicy Zaczepianie turystów przez grupę osób na starówce. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Zaczepianie turystów przez grupę osób na starówce. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Kradzież kół od samochodów na parkingu,0,0,0,0,1,0,0,0,0
+W okolicy Uszkodzenie elewacji budynku przez graffiti. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Demolowanie ławek przystankowych nocą,0,0,0,0,1,0,0,0,0
+Podejrzane osoby przy przedszkolu w godzinach porannych,0,0,0,0,1,0,0,0,0
+Wandalizm na terenie boiska sportowego,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Wandalizm na terenie boiska sportowego. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Nielegalne zgromadzenia i libacje nocą w parku. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Zakłócanie porządku przez osoby pod wpływem alkoholu,0,0,0,0,1,0,0,0,0
+Proszę o interwencję: Bezpański pies biega po osiedlu i wygląda na chorego. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Gniazdo szerszeni w budce elektrycznej,0,0,0,0,0,1,0,0,0
+Wąż widziany przy placu zabaw,0,0,0,0,0,1,0,0,0
+Kuna niszczy samochody na parkingu,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Kuna niszczy samochody na parkingu. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Porzucona klatka z ptakami w parku,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Porzucona klatka z ptakami w parku. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Porzucona klatka z ptakami w parku. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Mysz lub szczur widziany w klatce schodowej. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Stado dzików żeruje na osiedlowym trawniku. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Martwe gołębie przy bloku mieszkalnym,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Pies zostaje sam w mieszkaniu i wyje przez cały dzień. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Jenot widziany przy przedszkolu,0,0,0,0,0,1,0,0,0
+Na osiedlu Jenot widziany przy przedszkolu. Sytuacja jest uciążliwa dla mieszkańców.,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Pies agresywnie reaguje na przechodniów za ogrodzeniem. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Na osiedlu Gniazdo myszołowa na słupie elektrycznym. Sytuacja jest uciążliwa dla mieszkańców.,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Wiewiórka z raną na grzbiecie w parku. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Psy ganiają za biegaczami na ścieżce zdrowia,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Kormorany niszczą stawy miejskie zjadając ryby. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Gołębie hałasują na parapecie całą noc,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Gołębie hałasują na parapecie całą noc. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Ranny jeleń przy drodze do lasu. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Znaleziono rannego jerzykiem na balkonie,0,0,0,0,0,1,0,0,0
+Na osiedlu Znaleziono rannego jerzykiem na balkonie. Sytuacja jest uciążliwa dla mieszkańców.,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Znaleziono rannego jerzykiem na balkonie. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Martwy gołąb na balkonie pustego mieszkania,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Martwy gołąb na balkonie pustego mieszkania. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Na osiedlu Zaskroniec widziany przy przedszkolu. Sytuacja jest uciążliwa dla mieszkańców.,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Zaskroniec widziany przy przedszkolu. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Na osiedlu Jaskółki budują gniazda i brudzą balkon. Sytuacja jest uciążliwa dla mieszkańców.,0,0,0,0,0,1,0,0,0
+Zgłaszam problem w komunikacji: Kierowca nie poczekał na pasażera biegnącego do autobusu. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Tramwaj utknął na torach przez awarię. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Zbyt małe autobusy na zatłoczonej linii,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Przystanek przeniesiono i nikt o tym nie informował. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Kierowca tramwaju palił papierosa w kabinie,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Kierowca tramwaju palił papierosa w kabinie. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Kierowca tramwaju palił papierosa w kabinie. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Autobus nie podjeżdża do krawędzi przystanku. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Rozkład jazdy na przystanku jest nieczytelny,0,0,0,0,0,0,1,0,0
+Kierowca autobusu nie otworzył tylnych drzwi,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Autobus przejechał przystanek bez zatrzymania. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Kierowca odmówił przewozu wózka dziecięcego. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Tramwaj zatrzymał się daleko od przystanku. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Kierowca autobusu był niegrzeczny wobec starszej pani. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Tramwaj odjeżdża przed zamknięciem wszystkich drzwi. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Tramwaj odjeżdża przed zamknięciem wszystkich drzwi. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Autobus się zepsuł i pasażerowie musieli czekać godzinę,0,0,0,0,0,0,1,0,0
+Proszę o weryfikację: Przystanek jest w niebezpiecznym miejscu przy ruchliwej ulicy. Rozkład jazdy nie zgadza się z rzeczywistością.,0,0,0,0,0,0,1,0,0
+Autobus nie kursuje zgodnie z rozkładem w weekendy,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Biletomaty na przystanku są nieczynne od tygodnia. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Tramwaj jest zbyt zatłoczony w godzinach szczytu. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Brak informacji o opóźnieniach na tablicy przystankowej. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Autobus nie jest przystosowany dla osób niepełnosprawnych,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Przystanek nie ma zadaszenia i pasażerowie mokną. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Aplikacja mobilna pokazuje błędne czasy przyjazdu. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Proszę o interwencję w sprawie: Drzewo pochylone nad chodnikiem i może spaść na przechodniów. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Drzewo przewróciło się na ogrodzenie posesji,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Krzewy przy chodniku są nieprzycinane od lat. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Gałęzie drzewa wchodzą na balkon mieszkania. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Trawnik na boisku szkolnym jest zniszczony. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: Brakuje drzew wzdłuż nowej ulicy. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Liście nie są grabione w parku od jesieni. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: ce przy blokach są zaniedbane i zarośnięte. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Proszę o koszenie trawy na terenie zielonym przy bloku. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Klomb przy pomniku jest zaniedbany i brudny. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Drzewo ma grzyba u podstawy pnia i może się przewrócić. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Krzewy przy placu zabaw są zbyt gęste i niebezpieczne. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Drzewa przy alei wymagają formowania koron,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Teren zielony przy kościele jest zarośnięty. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Trawnik przy przystanku jest zaniedbany,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Trawnik przy przystanku jest zaniedbany. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Trawniki przy alejkach parkowych są wydeptane. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Nasadzenia przy rondzie wymagają uzupełnienia. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla przy budynku szkoły jest zaniedbana. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: przy budynku szkoły jest zaniedbana. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Drzewo ma uszkodzony pień po kolizji z samochodem,0,0,0,0,0,0,0,1,0
+Krzewy przy placu miejskim są przerzedzone i brzydkie,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: Gałęzie po wichurze leżą na terenie parku od tygodnia. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla Drzewa przy bulwarze nadrzecznym wymagają ochrony. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Drzewo przy przystanku zagraża bezpieczeństwu pasażerów. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Zgłaszam problem: Problem z odczytem wodomierza i nieprawidłowy rachunek. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Kiedy będzie czynny urząd w święto,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Jak uzyskać kartę mieszkańca uprawniającą do zniżek. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Kiedy planowana jest budowa nowego przedszkola,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Jak zgłosić zmianę adresu zameldowania. Dziękuję.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Czy mogę zarezerwować salę w domu kultury na urodziny. Dziękuję.,0,0,0,0,0,0,0,0,1
+Jak uzyskać zaświadczenie o niezaleganiu z podatkami,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Kiedy będą wyniki rekrutacji do przedszkoli. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Gdzie złożyć skargę na pracownika urzędu. Dziękuję.,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Kiedy będzie dostępny nowy formularz podatkowy. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Gdzie uzyskać informację o dotacjach dla przedsiębiorców,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Jak złożyć wniosek o ulgi w podatku rolnym. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Kiedy zostaną rozpatrzone wnioski o stypendia socjalne,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Kiedy zostaną rozpatrzone wnioski o stypendia socjalne. Dziękuję.,0,0,0,0,0,0,0,0,1
+Proszę o wyjaśnienie sposobu obliczania podatku śmieciowego,0,0,0,0,0,0,0,0,1
+Jak zgłosić błąd w danych adresowych nieruchomości,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Jak zgłosić błąd w danych adresowych nieruchomości. Dziękuję.,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Proszę o wyjaśnienie zasad naliczania opłaty targowej. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Jak uzyskać potwierdzenie numeru PESEL,0,0,0,0,0,0,0,0,1
+Kiedy odbędą się konsultacje społeczne w sprawie planu zagospodarowania,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Proszę o informację o warunkach wynajmu świetlicy wiejskiej. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Proszę o informację o warunkach wynajmu świetlicy wiejskiej. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Gdzie uzyskać zaświadczenie o przeznaczeniu działki w planie miejscowym. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Gdzie uzyskać zaświadczenie o przeznaczeniu działki w planie miejscowym. Dziękuję.,0,0,0,0,0,0,0,0,1
+Jak zgłosić nowy numer telefonu do kontaktu z urzędem,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Proszę o kopię umowy dzierżawy terenu miejskiego. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Proszę o wyjaśnienie naliczenia opłaty adiacenckiej. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Kiedy zostanie naprawiona strona internetowa urzędu. Dziękuję.,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Jak uzyskać odpis z księgi wieczystej. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Proszę o informację o limitach dofinansowania do fotowoltaiki. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Kiedy będzie dostępna historia zmian w ewidencji gruntów. Dziękuję.,0,0,0,0,0,0,0,0,1
+Jak przedłużyć umowę najmu lokalu komunalnego,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Gdzie znajdę archiwalne numery biuletynu informacji publicznej. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Kiedy zostaną zaktualizowane dane w systemie podatkowym. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Proszę o wyjaśnienie różnicy w opłatach za wieczyste użytkowanie,0,0,0,0,0,0,0,0,1
+Zgłaszam problem: Proszę o wyjaśnienie różnicy w opłatach za wieczyste użytkowanie. Proszę o interwencję.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Proszę o wyjaśnienie różnicy w opłatach za wieczyste użytkowanie. Dziękuję.,0,0,0,0,0,0,0,0,1
+Proszę o informację o dostępnych lokalach do wynajęcia od miasta,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Proszę o informację o dostępnych lokalach do wynajęcia od miasta. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Kiedy będzie dostępny plan inwestycji miejskich na przyszły rok,0,0,0,0,0,0,0,0,1
+Proszę o wyjaśnienie zasad korzystania z parkingu Park&Ride,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Gdzie znajdę informacje o sesjach rady dzielnicy. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Samochód stoi na zakazie przy wejściu do szpitala od rana,1,0,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Ktoś wyrzucił stary komputer do rowu. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: po budowie zalegają przy drodze od miesiąca. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+Od kilku dni po budowie zalegają przy drodze od miesiąca. Kontenery/kosze są przepełnione i odpady stoją obok. Proszę o interwencję.,0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Puste butelki po alkoholu leżą przy ławce w parku. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+Odpady organiczne wyrzucone do pojemnika na papier,0,1,0,0,0,0,0,0,0
+"Zgłaszam sprawę dotyczącą odpadów: Stare zabawki i ubrania porzucone przy kontenerze. Proszę o informację, kiedy będzie odbiór i uporządkowanie miejsca.",0,1,0,0,0,0,0,0,0
+"Na naszym osiedlu występuje problem: Stare zabawki i ubrania porzucone przy kontenerze. Sytuacja się powtarza, proszę o szybkie rozwiązanie.",0,1,0,0,0,0,0,0,0
+Proszę o pomoc w sprawie: z centrum logistycznego pracującego całą dobę. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Ciągłe szczekanie psa u sąsiada przez całą noc. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Hałas z zakładu produkcji mebli w dzień i w nocy,0,0,1,0,0,0,0,0,0
+Od kilku dni z rozładunku ciężarówek przy hurtowni rano. Szczególnie wieczorami i w nocy jest bardzo głośno. Proszę o reakcję.,0,0,1,0,0,0,0,0,0
+Głośna wentylacja z kuchni restauracyjnej całą dobę,0,0,1,0,0,0,0,0,0
+Proszę o pomoc w sprawie: Głośna wentylacja z kuchni restauracyjnej całą dobę. Problem pojawia się regularnie.,0,0,1,0,0,0,0,0,0
+Hałas z parkingu wielopoziomowego w nocy,0,0,1,0,0,0,0,0,0
+Zgłaszam uciążliwy hałas: z sortowni odpadów przy osiedlu. Nie da się normalnie odpocząć. Proszę o interwencję.,0,0,1,0,0,0,0,0,0
+Proszę o interwencję: Pęknięta studzienka przy nowym osiedlu. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Brak oświetlenia przy nowej hali sportowej,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Zarwany chodnik przy skrzyżowaniu głównych ulic. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Proszę o interwencję: Pęknięty asfalt przy przejeździe kolejowym. Po deszczu sytuacja się pogarsza.,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Pęknięty asfalt przy przejeździe kolejowym. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Uszkodzona latarnia przy przejściu dla pieszych w centrum. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Brak oznakowania na skrzyżowaniu po remoncie. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+Zgłaszam problem infrastruktury: Brak oświetlenia przy wejściu do parku od strony wschodniej. To utrudnia poruszanie się i stwarza zagrożenie.,0,0,0,1,0,0,0,0,0
+Na terenie osiedla Brak oświetlenia przy wejściu do parku od strony wschodniej. Proszę o naprawę w możliwie krótkim czasie.,0,0,0,1,0,0,0,0,0
+W okolicy Wandale niszczą kosze na śmieci w parku miejskim. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Zakłócanie porządku przez kiboli w dniu meczu. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+W okolicy Wybita szyba w witrynie sklepu nocą. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Wandalizm na terenie cmentarza wojennego. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Zakłócanie ciszy nocnej przez imprezę na dachu. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+W okolicy Kradzieże z ogródków działkowych przy ul. Kwiatowej. Mieszkańcy czują się niebezpiecznie. Proszę o reakcję.,0,0,0,0,1,0,0,0,0
+Zgłaszam kwestię bezpieczeństwa: Dewastacja nowych nasadzeń przez grupę młodzieży. Proszę o sprawdzenie i podjęcie działań.,0,0,0,0,1,0,0,0,0
+Na osiedlu Bezpański pies rasy agresywnej biega przy szkole. Sytuacja jest uciążliwa dla mieszkańców.,0,0,0,0,0,1,0,0,0
+Kaczki zamieszkały w studzience kanalizacyjnej,0,0,0,0,0,1,0,0,0
+Na osiedlu Gołębie zanieczyszczają balkon budynku. Sytuacja jest uciążliwa dla mieszkańców.,0,0,0,0,0,1,0,0,0
+Martwy lis przy drodze do przedszkola,0,0,0,0,0,1,0,0,0
+Proszę o interwencję: Martwy lis przy drodze do przedszkola. Problem pojawia się regularnie.,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Bezdomny kot ranny w łapę przy sklepie. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Rój pszczół na latarni ulicznej,0,0,0,0,0,1,0,0,0
+Kret niszczy trawnik przy placu zabaw,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Kret niszczy trawnik przy placu zabaw. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Martwe kaczątka w stawie parkowym,0,0,0,0,0,1,0,0,0
+Gniazdo bocianie na słupie energetycznym wymaga zabezpieczenia,0,0,0,0,0,1,0,0,0
+Zgłaszam problem ze zwierzętami: Ranny ptak drapieżny przy drodze szybkiego ruchu. Proszę o pomoc i informację co można zrobić.,0,0,0,0,0,1,0,0,0
+Proszę o weryfikację: Brak informacji o zastępczej komunikacji podczas remontu. Rozkład jazdy nie zgadza się z rzeczywistością.,0,0,0,0,0,0,1,0,0
+Tramwaj linii 8 ma ciągłe opóźnienia w godzinach porannych,0,0,0,0,0,0,1,0,0
+Proszę o weryfikację: Kierowca autobusu odmówił otwarcia drzwi na przystanku. Rozkład jazdy nie zgadza się z rzeczywistością.,0,0,0,0,0,0,1,0,0
+Zgłaszam problem w komunikacji: Brak połączenia autobusowego do nowego centrum handlowego. Kursy są opóźnione/nieregularne. Proszę o sprawdzenie.,0,0,0,0,0,0,1,0,0
+Kierowca autobusu jedzie inną trasą niż oznaczona,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Tramwaj nie przyjechał zgodnie z rozkładem dwa razy z rzędu. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Brak ławki i wiaty na nowym przystanku przy szpitalu,0,0,0,0,0,0,1,0,0
+Tramwaj linii 3 zawsze jest przepełniony,0,0,0,0,0,0,1,0,0
+Kierowca nie poczekał na osobę z wózkiem,0,0,0,0,0,0,1,0,0
+Od jakiegoś czasu Autobus jedzie zbyt wolno i powoduje spóźnienia pasażerów. Pasażerowie mają problem z dojazdem. Proszę o poprawę sytuacji.,0,0,0,0,0,0,1,0,0
+Kierowca tramwaju zamknął drzwi przed nosem pasażera,0,0,0,0,0,0,1,0,0
+Brak nocnych kursów do dzielnicy przemysłowej,0,0,0,0,0,0,1,0,0
+Autobus nie ma działającego systemu ogłaszania przystanków,0,0,0,0,0,0,1,0,0
+Autobus ma nieczytelny wyświetlacz numeru linii,0,0,0,0,0,0,1,0,0
+Proszę o weryfikację: Kierowca tramwaju ruszył gwałtownie i pasażer upadł. Rozkład jazdy nie zgadza się z rzeczywistością.,0,0,0,0,0,0,1,0,0
+Zgłaszam sprawę związaną z zielenią: Trawnik przy nowej inwestycji jest zniszczony przez ciężarówki. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: Drzewa przy parkingu wymagają cięcia pielęgnacyjnego. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Drzewa przy parkingu wymagają cięcia pielęgnacyjnego. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Krzewy przy wejściu do szkoły są zarośnięte,0,0,0,0,0,0,0,1,0
+Nasadzenia przy moście są suche i zaniedbane,0,0,0,0,0,0,0,1,0
+Zieleń przy przystanku wymaga uporządkowania,0,0,0,0,0,0,0,1,0
+Na terenie osiedla przy przystanku wymaga uporządkowania. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Trawnik przy pomniku jest wydeptany,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: Drzewa przy cmentarzu wymagają przycięcia. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Nasadzenia przy stacji kolejowej są zniszczone. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Zgłaszam sprawę związaną z zielenią: przy wjeździe na osiedle jest sucha. Proszę o uporządkowanie/konserwację.,0,0,0,0,0,0,0,1,0
+Na terenie osiedla przy wjeździe na osiedle jest sucha. Proszę o działania służb.,0,0,0,0,0,0,0,1,0
+Proszę o interwencję w sprawie: Trawnik przy centrum kultury jest zachwaszczony. Sytuacja trwa od dłuższego czasu.,0,0,0,0,0,0,0,1,0
+Proszę o pomoc w sprawie: Jak uzyskać informację o stanie mojej sprawy w urzędzie. Dziękuję.,0,0,0,0,0,0,0,0,1
+Zgłaszam sprawę: Jak uzyskać informację o stanie mojej sprawy w urzędzie. Proszę o rozpatrzenie i informację zwrotną.,0,0,0,0,0,0,0,0,1
+Proszę o pomoc w sprawie: Kiedy będą dostępne nowe formularze do pobrania. Dziękuję.,0,0,0,0,0,0,0,0,1

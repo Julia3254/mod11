@@ -1,0 +1,18 @@
+seed: 42
+test_size: 0.15
+dev_size: 0.15
+
+text_col: text
+label_cols:
+  - label_parking
+  - label_smieci
+  - label_halas
+  - label_infrastruktura
+  - label_bezpieczenstwo
+  - label_zwierzeta
+  - label_transport
+  - label_zielen
+  - label_inne
+
+raw_filename: raw_dataset_aug.csv
+processed_subdir: bert
